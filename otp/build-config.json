@@ -1,0 +1,9 @@
+{
+  "osm": [
+    { "source": "washington-latest.osm.pbf" }
+  ],
+  "transitFeeds": [
+    { "type": "gtfs", "feedId": "kcm", "source": "king_county_metro.zip" },
+    { "type": "gtfs", "feedId": "st", "source": "sound_transit.zip" }
+  ]
+}

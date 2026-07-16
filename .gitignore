@@ -1,0 +1,29 @@
+# --- Large downloaded data & build artifacts (regenerable via scripts/fetch-data + build-graph) ---
+data/
+otp/*.pbf
+otp/*.osm
+otp/*.zip
+otp/*.jar
+otp/*.obj
+otp/graph*.obj
+
+# --- Logs ---
+*.log
+
+# --- Python backend ---
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Node / frontend ---
+node_modules/
+dist/
+build/
+.vite/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
